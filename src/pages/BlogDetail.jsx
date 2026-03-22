@@ -1,4 +1,6 @@
 import { useParams, Link } from 'react-router-dom';
+// 1. THÊM DÒNG NÀY: Import hình ảnh từ thư mục assets
+import hinhSolar4 from '../assets/solar4.jpg'; 
 
 const BlogDetail = () => {
   const { id } = useParams();
@@ -18,8 +20,13 @@ const BlogDetail = () => {
           <span>Ngày đăng: 22/03/2026</span>
         </div>
 
-        <div className="w-full h-[400px] bg-gray-800 rounded-3xl mb-12 overflow-hidden">
-          <img src="https://images.unsplash.com/photo-1508514177221-18d1427d5a42?w=1000" className="w-full h-full object-cover" />
+        {/* 2. SỬA CHỖ NÀY: Thay link Unsplash bằng biến hinhSolar4 */}
+        <div className="w-full h-[450px] bg-gray-800 rounded-3xl mb-12 overflow-hidden shadow-2xl border border-white/5">
+          <img 
+            src={hinhSolar4} 
+            alt="Giải pháp Solar 4" 
+            className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" 
+          />
         </div>
 
         <div className="text-gray-300 text-lg leading-loose space-y-6">
