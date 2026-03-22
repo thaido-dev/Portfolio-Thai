@@ -23,7 +23,7 @@ export default function HeroSection() {
           </p>
           
           <div className="flex flex-wrap gap-4">
-            <button className="bg-[#4ade80] text-[#0a1628] font-bold px-8 py-4 rounded-xl hover:shadow-[0_0_20px_rgba(74,222,128,0.4)] hover:bg-white transition-all duration-300">
+            <button className="bg-[#4ade80] text-[#7a8daa] font-bold px-8 py-4 rounded-xl hover:shadow-[0_0_20px_rgba(74,222,128,0.4)] hover:bg-white transition-all duration-300">
               Lưu liên hệ
             </button>
             <button className="border border-gray-700 text-white px-8 py-4 rounded-xl hover:bg-white/5 transition-all">
